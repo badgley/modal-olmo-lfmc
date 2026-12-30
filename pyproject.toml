@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "modal-lfmc"
+dynamic = ["version"]
+description = "A Python package"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+authors = [{name = "Solveit", email = "nobody@fast.ai"}]
+classifiers = ["Programming Language :: Python :: 3", "Programming Language :: Python :: 3 :: Only"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["fastship"]
+
+[project.urls]
+Homepage = "https://github.com/AnswerDotAI/modal-lfmc"
+Documentation = "https://AnswerDotAI.github.io/modal-lfmc/"
+Repository = "https://github.com/AnswerDotAI/modal-lfmc"
+Issues = "https://github.com/AnswerDotAI/modal-lfmc/issues"
+
+[project.entry-points.fastship]
+modal_lfmc = "modal_lfmc._modidx:d"
+
+[tool.setuptools.dynamic]
+version = { attr = "modal_lfmc.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["modal_lfmc"]
