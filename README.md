@@ -1,6 +1,6 @@
 # modal-lfmc
 
-A Python package exploring olmoearth, modal, and live fuel moisture predictions
+A Python package exploring fastai, olmoearth, modal, and live fuel moisture predictions
 
 ## Development
 
